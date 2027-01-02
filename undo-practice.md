@@ -50,3 +50,9 @@ This file documents the Git undo and recovery tools I've learned.
 - git push --tags: push all tags
 - Annotated tags are for releases; lightweight tags are for private/temporary labels
 - CI/CD pipelines often trigger on new tags
+
+
+Used git reset to undo local commits without leaving a trace, and git revert to safely undo public commits while preserving history.
+Used git reflog to find and recover commits that appeared permanently lost after a hard reset.
+Used git cherry-pick to surgically apply a single commit from one branch to another, and git bisect to binary-search through commit history and identify the exact commit that introduced a bug.
+Created annotated tags to mark releases, pushed them to GitHub, and managed them as the foundation for CI/CD triggers.
